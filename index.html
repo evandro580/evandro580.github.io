@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Evandro Azevedo | Desenvolvedor & Gamer</title>
+    <title>Evandro Azevedo | Desenvolvedor Frontend & Gamer</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -828,6 +828,51 @@
         .glow-text {
             text-shadow: 0 0 10px rgba(108, 99, 255, 0.5);
         }
+        
+        /* PAW Section */
+        .paw-section {
+            background: rgba(10, 12, 21, 0.8);
+            padding: 60px 0;
+            margin-top: 40px;
+            border-radius: 15px;
+            border: 1px solid var(--glass-border);
+        }
+        
+        .paw-info {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .paw-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        .paw-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .paw-link {
+            display: inline-block;
+            padding: 12px 25px;
+            background: var(--glass);
+            border-radius: 8px;
+            color: var(--text);
+            text-decoration: none;
+            transition: all 0.3s;
+            border: 1px solid var(--glass-border);
+        }
+        
+        .paw-link:hover {
+            background: linear-gradient(to right, var(--primary), var(--accent));
+            transform: translateY(-3px);
+        }
     </style>
 </head>
 <body>
@@ -863,7 +908,7 @@
                     <i class="fas fa-user"></i>
                 </div>
                 <h1>Evandro Azevedo</h1>
-                <p class="tagline">Desenvolvedor & <span class="typing-text">Gamer</span></p>
+                <p class="tagline">Desenvolvedor Frontend & <span class="typing-text">Gamer</span></p>
                 <div class="cta-buttons">
                     <a href="#about" class="cta-button"><i class="fas fa-user"></i> Conheça Mais</a>
                     <a href="#contact" class="cta-button secondary"><i class="fas fa-envelope"></i> Entre em Contato</a>
@@ -1012,6 +1057,30 @@
                     <div class="pet-icon">🐶</div>
                     <h3>Neve</h3>
                     <p>Minha cachorra leal e energética. Sempre pronta para uma brincadeira, um passeio no parque ou para me fazer companhia durante longas sessões de programação. Seu entusiasmo é contagiante e sempre me motiva a dar o meu melhor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- PAW Section -->
+    <section id="paw">
+        <div class="container">
+            <div class="paw-section">
+                <div class="paw-info">
+                    <h3>Projeto de PAW - Programação para Web</h3>
+                    <p><strong>Nome completo:</strong> Evandro Azevedo</p>
+                    <p><strong>Unidade Curricular:</strong> Programação para Web (PAW)</p>
+                    <p><strong>Como publicar no GitHub Pages:</strong></p>
+                    <ol style="text-align: left; max-width: 600px; margin: 20px auto; line-height: 1.8;">
+                        <li>Crie um repositório no GitHub com o nome <code>seu-usuario.github.io</code></li>
+                        <li>Faça upload dos arquivos HTML, CSS e JS do seu projeto</li>
+                        <li>Vá nas configurações do repositório > Pages</li>
+                        <li>Selecione a branch principal (main/master) como fonte</li>
+                        <li>Salve e aguarde alguns minutos para a publicação</li>
+                        <li>Seu site estará disponível em <code>https://seu-usuario.github.io</code></li>
+                    </ol>
+                    
+                   
                 </div>
             </div>
         </div>
